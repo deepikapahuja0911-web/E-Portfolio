@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Deepika Pahuja — Assistant Professor &amp; AI / Remote Sensing Researcher</title>
+  <meta
+    name="description"
+    content="Editorial portfolio and academic CV of Dr. Deepika Pahuja, Assistant Professor, Department of Computer Science & Technology, Manav Rachna University. PhD (IT), Amity University Noida. Research in AI, Deep Learning, Computer Vision, and Remote Sensing."
+  />
+
+  <!-- Typography: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS with flat editorial tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            offwhite: '#FAF9F7',
+            linen: '#F2EFEA',
+            surface: '#FFFFFF',
+            hairline: '#E5E0D8',
+            sand: '#C9B59C',
+            sage: '#B2B2A1',
+            charcoal: '#5A5348',
+            terracotta: '#B45743',
+            richblack: '#060403',
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          transitionTimingFunction: {
+            editorial: 'cubic-bezier(0.22, 1, 0.36, 1)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Self-contained editorial CSS (ensures exact styling online & offline) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-offwhite text-richblack antialiased selection:bg-terracotta selection:text-offwhite">
+
+  <!-- =========================================================
+       A. MINIMAL STICKY TOP NAVIGATION
+       Solid #FAF9F7, hairline bottom border appears on scroll
+  ========================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="editorial-container nav-inner">
+      <a href="#about" class="wordmark" aria-label="Dr. Deepika Pahuja — Home">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>Dr. Deepika Pahuja</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#credentials" class="nav-link">Education</a>
+        <a href="#impact" class="nav-link">Impact</a>
+        <a href="#contact" class="btn-pill btn-pill-dark">
+          <span class="btn-slide-wrap">
+            <span class="btn-slide-text">Get in Touch</span>
+            <span class="btn-slide-text btn-slide-clone" aria-hidden="true">Get in Touch</span>
+          </span>
+        </a>
+      </nav>
+
+      <button
+        id="mobile-menu-toggle"
+        class="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+        <svg class="icon-close hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="6" y1="18" x2="18" y2="6"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <div class="editorial-container mobile-menu-inner">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#research" class="mobile-nav-link">Research</a>
+        <a href="#credentials" class="mobile-nav-link">Education</a>
+        <a href="#impact" class="mobile-nav-link">Impact</a>
+        <a href="#contact" class="btn-pill btn-pill-dark w-fit mt-2">
+          <span>Get in Touch</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         B. EDITORIAL ABOUT / HERO SECTION
+         Asymmetric print spread + hero stagger + stat counters
+    ========================================================== -->
+    <section id="about" class="hero-section">
+      <div class="editorial-container">
+
+        <!-- Top Asymmetric Spread -->
+        <div class="hero-spread">
+          <div class="hero-eyebrow-col">
+            <figure class="hero-portrait-frame hero-reveal-item">
+              <img
+                src="assets/dr-deepika-portrait.jpg"
+                alt="Portrait of Dr. Deepika Pahuja, Assistant Professor and AI & Remote Sensing Researcher"
+                class="hero-portrait-img"
+                loading="eager"
+              />
+            </figure>
+            <div class="eyebrow-tag hero-reveal-item">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>AI &amp; Remote Sensing Researcher</span>
+            </div>
+            <p class="hero-meta hero-reveal-item">
+              Assistant Professor · Dept. of Computer Science &amp; Technology<br />
+              Manav Rachna University<br />
+              PhD (IT), Amity University Noida · <span class="nowrap">UGC-NET</span>
+            </p>
+          </div>
+
+          <div class="hero-headline-col">
+            <h1 class="hero-headline">
+              <span class="headline-mask"><span class="headline-line" style="--stagger: 0;">Advancing artificial intelligence,</span></span>
+              <span class="headline-mask"><span class="headline-line" style="--stagger: 1;">computer vision, and satellite</span></span>
+              <span class="headline-mask"><span class="headline-line" style="--stagger: 2;">image analysis through rigorous</span></span>
+              <span class="headline-mask"><span class="headline-line" style="--stagger: 3;">research and purposeful teaching.</span></span>
+            </h1>
+            <p class="hero-subcopy hero-reveal-item">
+              NET-qualified Assistant Professor with over 11 years of teaching and research experience,
+              currently with the Department of Computer Science &amp; Technology at Manav Rachna University.
+              Holding a PhD in Information Technology from
+              Amity University, Noida, my work centers on AI-driven satellite image analysis, object
+              detection, semantic segmentation, and urban expansion quantification.
+            </p>
+            <div class="hero-actions hero-reveal-item">
+              <a href="#research" class="btn-pill btn-pill-dark">
+                <span class="btn-slide-wrap">
+                  <span class="btn-slide-text">Explore Publications</span>
+                  <span class="btn-slide-text btn-slide-clone" aria-hidden="true">Explore Publications</span>
+                </span>
+                <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a href="#credentials" class="editorial-text-link">Academic Profile &amp; CV</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Spread: Video-style Preview + Animated Editorial Stats -->
+        <div class="hero-lower-grid">
+          <div class="reveal-up">
+            <button
+              id="open-overview-modal"
+              type="button"
+              class="preview-card group"
+              aria-label="Open Research Overview & Academic Dossier"
+            >
+              <div class="preview-image-wrap">
+                <img
+                  src="assets/hero-preview.jpg"
+                  alt="Minimalist academic research desk with printed manuscripts, linen notebook, and morning window light"
+                  class="preview-image js-parallax"
+                  data-parallax-speed="0.06"
+                  loading="eager"
+                />
+                <span class="preview-play-pill">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                  </svg>
+                  <span>Academic Dossier · PhD 2026</span>
+                </span>
+              </div>
+              <div class="preview-caption">
+                <div>
+                  <span class="preview-caption-label">Doctoral Thesis</span>
+                  <p class="preview-caption-title">Satellite Image Analysis Using AI Techniques</p>
+                </div>
+                <svg class="preview-caption-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </button>
+          </div>
+
+          <div class="hero-stats-col">
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+            <div class="stats-row" id="stats-trigger">
+              <div class="stat-item reveal-up" style="--delay: 0.05s;">
+                <div class="stat-value">
+                  <span class="js-counter" data-target="11" data-suffix="+">0+</span>
+                </div>
+                <p class="stat-label">Years Teaching</p>
+                <p class="stat-sub">Higher education &amp; research (since Aug 2015)</p>
+              </div>
+
+              <div class="stat-item reveal-up" style="--delay: 0.14s;">
+                <div class="stat-value">
+                  <span class="js-counter" data-target="11" data-suffix="">0</span>
+                </div>
+                <p class="stat-label">Published Papers</p>
+                <p class="stat-sub">8 journals &amp; 3 Scopus-indexed conferences</p>
+              </div>
+
+              <div class="stat-item reveal-up" style="--delay: 0.23s;">
+                <div class="stat-value">
+                  <span class="js-counter" data-target="3" data-suffix="">0</span>
+                </div>
+                <p class="stat-label">Design Registrations</p>
+                <p class="stat-sub">1 Indian design patent &amp; 2 UK registrations</p>
+              </div>
+            </div>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+            <p class="stats-footnote reveal-up" style="--delay: 0.28s;">
+              Google Scholar: <strong>57 Citations · h-index: 3 · i10-index: 3</strong> ·
+              3 Best Paper Awards (ICNDSA 2025, AICCoNS 2025, IMS Ghaziabad 2024) ·
+              IEEE Computer Society Member.
+            </p>
+          </div>
+        </div>
+
+        <!-- Academic Affiliations & Venue Colophon Marquee -->
+        <div class="marquee-section">
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+          <div class="marquee-wrapper" aria-label="Academic affiliations, publishers, and intellectual property offices">
+            <div class="marquee-track">
+              <div class="marquee-group">
+                <span class="marquee-item">Manav Rachna University</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">DAV Institute of Management</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">Amity University Noida</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">IEEE Computer Society</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">Engineered Science (Q1)</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">ETASR (Q2)</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">Taylor &amp; Francis</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">IP India</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+                <span class="marquee-item">IPO United Kingdom</span>
+                <span class="marquee-sep" aria-hidden="true">·</span>
+              </div>
+              <div class="marquee-group" aria-hidden="true">
+                <span class="marquee-item">Manav Rachna University</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">DAV Institute of Management</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">Amity University Noida</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">IEEE Computer Society</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">Engineered Science (Q1)</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">ETASR (Q2)</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">Taylor &amp; Francis</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">IP India</span>
+                <span class="marquee-sep">·</span>
+                <span class="marquee-item">IPO United Kingdom</span>
+                <span class="marquee-sep">·</span>
+              </div>
+            </div>
+          </div>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. SKILLS & STRENGTHS SECTION
+         Interactive 01-05 numbered list (60%) + tall image (40%)
+    ========================================================== -->
+    <section id="skills" class="skills-section">
+      <div class="editorial-container">
+        <div class="section-header-split">
+          <div>
+            <div class="eyebrow-tag reveal-up">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>Areas of Expertise</span>
+            </div>
+            <h2 class="section-heading reveal-up" style="--delay: 0.06s;">
+              Skills That Shape<br />Meaningful Impact
+            </h2>
+          </div>
+          <p class="section-lead reveal-up" style="--delay: 0.12s;">
+            Grounded in Python (TensorFlow, Keras, Scikit-learn), OpenCV, Matplotlib, and over a
+            decade of outcome-based computer science instruction and mentorship.
+          </p>
+        </div>
+
+        <div class="skills-split">
+          <!-- Left Column (60%): Numbered List 01-05 -->
+          <div class="skills-list" role="tablist" aria-label="Skills and strengths">
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+            <button
+              class="skill-row is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="skill-visual-panel"
+              data-skill-index="0"
+            >
+              <span class="skill-num">01</span>
+              <div class="skill-content">
+                <h3 class="skill-title">Deep Learning &amp; Computer Vision</h3>
+                <p class="skill-desc">
+                  CNN, RNN, GANs, Reinforcement Learning, custom YOLOv8/YOLOv11n-SEG architectures,
+                  SAM segmentation, and image &amp; video processing using OpenCV.
+                </p>
+              </div>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </button>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+            <button
+              class="skill-row"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-visual-panel"
+              data-skill-index="1"
+            >
+              <span class="skill-num">02</span>
+              <div class="skill-content">
+                <h3 class="skill-title">Remote Sensing &amp; Satellite Analysis</h3>
+                <p class="skill-desc">
+                  AI-driven high-resolution satellite imagery analysis, multi-scale object detection,
+                  semantic segmentation, and evidence-based urban expansion quantification.
+                </p>
+              </div>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </button>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+            <button
+              class="skill-row"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-visual-panel"
+              data-skill-index="2"
+            >
+              <span class="skill-num">03</span>
+              <div class="skill-content">
+                <h3 class="skill-title">Applied AI, Quantum &amp; Federated Systems</h3>
+                <p class="skill-desc">
+                  Generative AI and ML system design including co-invented UK Design Registration
+                  6533227 for a Quantum-Assisted Federated Learning Visualization Console.
+                </p>
+              </div>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </button>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+            <button
+              class="skill-row"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-visual-panel"
+              data-skill-index="3"
+            >
+              <span class="skill-num">04</span>
+              <div class="skill-content">
+                <h3 class="skill-title">Academic Leadership &amp; Teaching</h3>
+                <p class="skill-desc">
+                  Outcome-based education and curriculum development in AI, Machine Learning, Python,
+                  Data Structures, DBMS, Operating Systems, Computer Graphics, Automata Theory, and C/C++.
+                </p>
+              </div>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </button>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+            <button
+              class="skill-row"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="skill-visual-panel"
+              data-skill-index="4"
+            >
+              <span class="skill-num">05</span>
+              <div class="skill-content">
+                <h3 class="skill-title">Research, Publishing &amp; IP Innovation</h3>
+                <p class="skill-desc">
+                  Q1/Q2 Scopus publishing, 57 Google Scholar citations (h-index 3, i10-index 3),
+                  3 design registrations (1 Indian, 2 UK), and 3 Best Paper awards.
+                </p>
+              </div>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </button>
+            <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+          </div>
+
+          <!-- Right Column (40%): Tall Rounded Photo Frame -->
+          <div class="skills-visual-col">
+            <div id="skill-visual-panel" class="skill-visual-sticky reveal-up" role="tabpanel">
+              <div class="skill-frame">
+                <img
+                  src="assets/skill-cv.jpg"
+                  alt="Minimalist optical lens and glass block representing computer vision precision"
+                  class="skill-photo is-active"
+                  data-skill-photo="0"
+                />
+                <img
+                  src="assets/skill-remote-sensing.jpg"
+                  alt="Top-down editorial aerial view of river contours and agricultural land patterns"
+                  class="skill-photo"
+                  data-skill-photo="1"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/skill-qml.svg"
+                  alt="Minimalist editorial architectural plate depicting a Bloch sphere and hybrid quantum circuit geometry"
+                  class="skill-photo"
+                  data-skill-photo="2"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/skill-teaching.jpg"
+                  alt="Sunlit modern university seminar room with oak study table and notebooks"
+                  class="skill-photo"
+                  data-skill-photo="3"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/skill-research.jpg"
+                  alt="Bound printed academic journals tied with a terracotta ribbon on warm sand surface"
+                  class="skill-photo"
+                  data-skill-photo="4"
+                  loading="lazy"
+                />
+              </div>
+              <div class="skill-plate-meta">
+                <span id="skill-plate-num" class="skill-plate-num">PLATE 01 / 05</span>
+                <span id="skill-plate-label" class="skill-plate-label">Optical Precision &amp; Segmentation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. PUBLICATIONS, DESIGN PATENTS & AWARDS LEDGER
+         Authentic entries directly from Deepika_Pahuja _resume.docx
+    ========================================================== -->
+    <section id="research" class="research-section">
+      <div class="editorial-container">
+        <div class="section-header-split">
+          <div>
+            <div class="eyebrow-tag reveal-up">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>Scholarly Record</span>
+            </div>
+            <h2 class="section-heading reveal-up" style="--delay: 0.06s;">
+              Publications, Design<br />Patents &amp; Recognition
+            </h2>
+          </div>
+          <div class="filter-group reveal-up" role="group" aria-label="Filter scholarly record">
+            <button class="filter-pill is-active" type="button" data-filter="all">All</button>
+            <button class="filter-pill" type="button" data-filter="journal">Journals</button>
+            <button class="filter-pill" type="button" data-filter="conference">Conferences</button>
+            <button class="filter-pill" type="button" data-filter="patent">Design Patents</button>
+            <button class="filter-pill" type="button" data-filter="award">Awards</button>
+          </div>
+        </div>
+
+        <div class="research-ledger">
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Journal 1 (Q2, Dec 2026) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2026</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Journal · Q2</span>
+              <h3 class="ledger-title">ChatGPT in Indian Higher Education: Student Perceptions, Benefits, and Ethical Concerns</h3>
+              <p class="ledger-venue">P. Nagi, D. Pahuja, &amp; R. Gupta · Eng. Technol. Appl. Sci. Res. (ETASR), vol. 16, no. 6, pp. 40781–40788</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="etasr2026">
+              <span>Read Paper</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Journal 2 (Q1, 2026) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2026</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">Journal · Q1</span>
+              <h3 class="ledger-title">YOLOv8-OmniDet: Enhancing Object Detection in Remote Sensing with Improved Localization and Multi-Scale Feature Extraction</h3>
+              <p class="ledger-venue">D. Pahuja, S. Jain, &amp; S. Kumar · Engineered Science, vol. 40, 2105, pp. 1–15</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="omnidet2026">
+              <span>Read Paper</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Under Review -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">Review</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Under Review</span>
+              <h3 class="ledger-title">YOLOv11n-SEG with Segment Anything Model for Real-Time Object Detection and Segmentation in Satellite Imagery</h3>
+              <p class="ledger-venue">Manuscript under review · Multimedia Tools and Applications</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="yolov11sam">
+              <span>View Brief</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Journal 3 (Q2, Oct 2025) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2025</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Journal · Q2</span>
+              <h3 class="ledger-title">Evidence-based Inference and Quantification of Urban Expansion Using YOLOv8 and High-Resolution Satellite Imagery</h3>
+              <p class="ledger-venue">D. Pahuja, S. Jain, &amp; S. Kumar · Eng. Technol. Appl. Sci. Res. (ETASR), vol. 15, no. 5, pp. 26626–26631</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="etasr2025">
+              <span>Read Paper</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Conference 1 (2025) -->
+          <article class="ledger-row reveal-up" data-category="conference">
+            <span class="ledger-year">2025</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Conference · Taylor &amp; Francis</span>
+              <h3 class="ledger-title">Enhanced Object Detection in Military Surveillance using YOLOv8</h3>
+              <p class="ledger-venue">D. Pahuja &amp; S. Jain · AICCoNS 2025, University of Wollongong, Dubai, pp. 538–543</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="aiccons2025">
+              <span>View DOI</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Journal 4 (Q3, 2024) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2024</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Journal · Q3</span>
+              <h3 class="ledger-title">Leveraging Deep Hierarchies in CNNs for Enhanced Satellite Image Classification</h3>
+              <p class="ledger-venue">D. Pahuja, S. Jain, &amp; S. Kumar · Int. J. Intell. Syst. Appl. Eng. (IJISAE), vol. 12, no. 4, pp. 2239–2253</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="ijisae2024">
+              <span>Read Paper</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Conference 2 (2022) -->
+          <article class="ledger-row reveal-up" data-category="conference">
+            <span class="ledger-year">2022</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Conference · IEEE</span>
+              <h3 class="ledger-title">An Automatic Detection of Military Weapons Using Multi-Level CNN Architecture</h3>
+              <p class="ledger-venue">D. Pahuja &amp; S. Jain · 10th ICRITO, Noida, India, pp. 1–4</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="icrito2022">
+              <span>View DOI</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Journal 5 (UGC Care, 2021) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2021</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Journal · UGC Care</span>
+              <h3 class="ledger-title">Satellite Imagery in Various Domains: Review</h3>
+              <p class="ledger-venue">D. Pahuja &amp; S. Jain · Vidyabharati Int. Interdisciplinary Research Journal (Special Issue), pp. 2633–2644</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="viirj2021">
+              <span>Read Paper</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Conference 3 (2020) -->
+          <article class="ledger-row reveal-up" data-category="conference">
+            <span class="ledger-year">2020</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Conference · IEEE</span>
+              <h3 class="ledger-title">Recognition of Sign Language Symbols using Templates</h3>
+              <p class="ledger-venue">D. Pahuja &amp; S. Jain · 8th ICRITO, Noida, India, pp. 1157–1160</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="icrito2020">
+              <span>View DOI</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Earlier Journal Papers (2013-2014) -->
+          <article class="ledger-row reveal-up" data-category="journal">
+            <span class="ledger-year">2013–14</span>
+            <div class="ledger-main">
+              <span class="ledger-tag">Journal Reviews · IJSR &amp; IJERT</span>
+              <h3 class="ledger-title">Foundational Reviews on Outlier Detection &amp; Educational Data Mining (3 Papers)</h3>
+              <p class="ledger-venue">IJSR vol. 3 no. 11–12 (2014) · IJERT vol. 2 no. 3 (2013)</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="earlyjournals">
+              <span>View Archive</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- UK Design Reg 2 (2026) -->
+          <article class="ledger-row reveal-up" data-category="patent">
+            <span class="ledger-year">2026</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">UK Design Registration · 6533227</span>
+              <h3 class="ledger-title">Quantum-Assisted Federated Learning Visualization Console</h3>
+              <p class="ledger-venue">Intellectual Property Office (IPO), United Kingdom · Co-Inventor</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="patent_uk2">
+              <span>View Patent</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- UK Design Reg 1 (2026) -->
+          <article class="ledger-row reveal-up" data-category="patent">
+            <span class="ledger-year">2026</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">UK Design Registration · 6525561</span>
+              <h3 class="ledger-title">Real-Time Lip Detection and Speech Prediction Computer Terminal Using Machine Learning Device</h3>
+              <p class="ledger-venue">Intellectual Property Office (IPO), United Kingdom · Co-Inventor</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="patent_uk1">
+              <span>View Patent</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Indian Design Patent (2025) -->
+          <article class="ledger-row reveal-up" data-category="patent">
+            <span class="ledger-year">2025</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">Indian Design Patent · 477821-001</span>
+              <h3 class="ledger-title">Generative AI-Powered Smart Content Creation Tablet</h3>
+              <p class="ledger-venue">Intellectual Property India, Government of India · Co-Inventor</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="patent_in">
+              <span>View Patent</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <!-- Awards -->
+          <article class="ledger-row reveal-up" data-category="award">
+            <span class="ledger-year">2025</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">Best Paper Award</span>
+              <h3 class="ledger-title">Best Paper Award — ICNDSA 2025 &amp; AICCoNS 2025</h3>
+              <p class="ledger-venue">CHRIST University (ICNDSA 2025) · University of Wollongong, Dubai (AICCoNS 2025)</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="awards">
+              <span>View Honors</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+          <article class="ledger-row reveal-up" data-category="award">
+            <span class="ledger-year">2024</span>
+            <div class="ledger-main">
+              <span class="ledger-tag ledger-tag-accent">Best Paper Award</span>
+              <h3 class="ledger-title">Best Paper Award — IMS Ghaziabad International Conference &amp; University Rank Holder</h3>
+              <p class="ledger-venue">IMS Ghaziabad (2024) · Rank Holder in B.Sc. (Hons.) &amp; M.Tech (CS)</p>
+            </div>
+            <button class="ledger-action js-open-brief" type="button" data-brief="awards">
+              <span>View Honors</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </article>
+          <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. ACADEMIC QUALIFICATIONS & EXPERIENCE STRIP
+         Crisp flat 2-column hairline layout from resume
+    ========================================================== -->
+    <section id="credentials" class="credentials-section">
+      <div class="editorial-container">
+        <div class="credentials-grid">
+          <!-- Left: Teaching Experience -->
+          <div class="reveal-up">
+            <div class="eyebrow-tag">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>Teaching Experience</span>
+            </div>
+            <h2 class="credentials-heading">Manav Rachna University</h2>
+            <p class="credentials-role">Assistant Professor — Department of Computer Science &amp; Technology</p>
+            <p class="credentials-meta">Prior tenure: Assistant Professor (Computer Applications), DAV Institute of Management, Faridabad (Aug 2015 – 2026)</p>
+            <div class="hairline-draw credentials-divider" data-reveal-line aria-hidden="true"></div>
+            <p class="credentials-sublabel">Subjects Taught</p>
+            <div class="subject-tags">
+              <span class="subject-tag">Artificial Intelligence</span>
+              <span class="subject-tag">Machine Learning</span>
+              <span class="subject-tag">Python Programming</span>
+              <span class="subject-tag">Data Structures</span>
+              <span class="subject-tag">DBMS</span>
+              <span class="subject-tag">Operating Systems</span>
+              <span class="subject-tag">Computer Graphics</span>
+              <span class="subject-tag">C &amp; C++ Programming</span>
+            </div>
+            <p class="credentials-membership">
+              <strong>Professional Membership:</strong> IEEE Computer Society Member
+            </p>
+          </div>
+
+          <!-- Right: Academic Qualifications -->
+          <div class="reveal-up" style="--delay: 0.08s;">
+            <div class="eyebrow-tag">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>Academic Qualifications</span>
+            </div>
+            <div class="edu-list">
+              <div class="edu-row">
+                <span class="edu-year">2026</span>
+                <div>
+                  <h3 class="edu-title">PhD (Information Technology)</h3>
+                  <p class="edu-inst">Amity University, Noida · July 2026</p>
+                  <p class="edu-note">Thesis: “Satellite Image Analysis Using Artificial Intelligence Techniques”</p>
+                </div>
+              </div>
+              <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+              <div class="edu-row">
+                <span class="edu-year">2019</span>
+                <div>
+                  <h3 class="edu-title">UGC-NET Qualified</h3>
+                  <p class="edu-inst">Computer Science &amp; Applications · Dec 2019</p>
+                </div>
+              </div>
+              <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+              <div class="edu-row">
+                <span class="edu-year">2013</span>
+                <div>
+                  <h3 class="edu-title">M.Tech (Computer Science)</h3>
+                  <p class="edu-inst">Banasthali Vidyapith · University Rank Holder</p>
+                </div>
+              </div>
+              <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+              <div class="edu-row">
+                <span class="edu-year">2011</span>
+                <div>
+                  <h3 class="edu-title">M.Sc. (Computer Science)</h3>
+                  <p class="edu-inst">Banasthali Vidyapith</p>
+                </div>
+              </div>
+              <div class="hairline-draw" data-reveal-line aria-hidden="true"></div>
+
+              <div class="edu-row">
+                <span class="edu-year">2009</span>
+                <div>
+                  <h3 class="edu-title">B.Sc. (Hons.) Computer Science</h3>
+                  <p class="edu-inst">M.D. University · University Rank Holder</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. VOICES & IMPACT SECTION
+         Flat bordered carousel cards + summary metric card
+    ========================================================== -->
+    <section id="impact" class="impact-section">
+      <div class="editorial-container">
+        <div class="impact-header">
+          <div>
+            <div class="eyebrow-tag reveal-up">
+              <span class="accent-dot" aria-hidden="true"></span>
+              <span>Recognition &amp; Impact</span>
+            </div>
+            <h2 class="section-heading reveal-up" style="--delay: 0.06s;">
+              Real Research. Real Results.<br />Real Impact.
+            </h2>
+          </div>
+          <div class="carousel-controls reveal-up" style="--delay: 0.12s;">
+            <button
+              id="carousel-prev"
+              class="carousel-btn"
+              type="button"
+              aria-label="Previous impact card"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button
+              id="carousel-next"
+              class="carousel-btn"
+              type="button"
+              aria-label="Next impact card"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="impact-carousel" class="carousel-track" role="region" aria-label="Research impact metrics and recognition highlights">
+
+          <!-- First Card: Summary Metric Card -->
+          <article class="impact-card impact-card-summary reveal-up">
+            <div>
+              <div class="stars-row" aria-label="5 out of 5 terracotta star highlight">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#B45743" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#B45743" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#B45743" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#B45743" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="#B45743" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <div class="summary-metric">57 <span class="summary-unit">Citations</span></div>
+              <p class="summary-submetric">h-index: 3 · i10-index: 3 · 3 Best Paper Awards</p>
+            </div>
+            <p class="summary-copy">
+              Google Scholar impact across remote sensing, deep learning, outlier detection, and
+              applied computer vision, paired with 11+ years in higher education.
+            </p>
+          </article>
+
+          <!-- Highlight Card 1: Q1 Publication -->
+          <article class="impact-card reveal-up" style="--delay: 0.06s;">
+            <div class="card-author">
+              <div class="author-monogram" aria-hidden="true">Q1</div>
+              <div>
+                <h3 class="author-name">Engineered Science</h3>
+                <p class="author-role">Journal Publication · 2026</p>
+              </div>
+            </div>
+            <blockquote class="card-quote">
+              “YOLOv8-OmniDet: Enhancing Object Detection in Remote Sensing with Improved Localization
+              and Multi-Scale Feature Extraction” — published in Engineered Science (Q1, vol. 40, 2105).
+            </blockquote>
+            <button class="card-link js-open-brief" type="button" data-brief="omnidet2026">Read Paper</button>
+          </article>
+
+          <!-- Highlight Card 2: Best Paper Honors -->
+          <article class="impact-card reveal-up" style="--delay: 0.12s;">
+            <div class="card-author">
+              <div class="author-monogram" aria-hidden="true">BP</div>
+              <div>
+                <h3 class="author-name">3 Best Paper Awards</h3>
+                <p class="author-role">2024 – 2025 International Conferences</p>
+              </div>
+            </div>
+            <blockquote class="card-quote">
+              Honored with Best Paper recognition at ICNDSA 2025 (CHRIST University), AICCoNS 2025
+              (University of Wollongong, Dubai), and IMS Ghaziabad International Conference (2024).
+            </blockquote>
+            <button class="card-link js-open-brief" type="button" data-brief="awards">View Honors</button>
+          </article>
+
+          <!-- Highlight Card 3: International Design IP -->
+          <article class="impact-card reveal-up" style="--delay: 0.18s;">
+            <div class="card-author">
+              <div class="author-monogram" aria-hidden="true">IP</div>
+              <div>
+                <h3 class="author-name">3 Design Registrations</h3>
+                <p class="author-role">IP India &amp; IPO United Kingdom</p>
+              </div>
+            </div>
+            <blockquote class="card-quote">
+              Co-inventor on one Indian Design Patent (477821-001) and two UK Design Registrations
+              covering real-time lip detection (6525561) and quantum-assisted federated learning (6533227).
+            </blockquote>
+            <button class="card-link js-open-brief" type="button" data-brief="patent_uk2">View Patent</button>
+          </article>
+
+          <!-- Highlight Card 4: Academic Distinction -->
+          <article class="impact-card reveal-up" style="--delay: 0.24s;">
+            <div class="card-author">
+              <div class="author-monogram" aria-hidden="true">UR</div>
+              <div>
+                <h3 class="author-name">University Rank Holder</h3>
+                <p class="author-role">B.Sc. (Hons.) &amp; M.Tech (CS)</p>
+              </div>
+            </div>
+            <blockquote class="card-quote">
+              Earned University Rank Holder distinction in both B.Sc. (Hons.) Computer Science
+              (M.D. University) and M.Tech (CS) (Banasthali Vidyapith), alongside UGC-NET qualification.
+            </blockquote>
+            <button class="card-link js-open-brief" type="button" data-brief="overview">Academic Dossier</button>
+          </article>
+
+        </div>
+
+        <!-- Subtle Hairline Carousel Progress Indicator -->
+        <div class="carousel-progress-track" aria-hidden="true">
+          <div id="carousel-progress-fill" class="carousel-progress-fill"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       G. DARK EDITORIAL FOOTER
+       Flat #060403 background, #FAF9F7 text
+  ========================================================== -->
+  <footer id="contact" class="site-footer">
+    <div class="editorial-container">
+      <div class="footer-top">
+        <div class="eyebrow-tag eyebrow-dark reveal-up">
+          <span class="accent-dot" aria-hidden="true"></span>
+          <span>Faridabad, Haryana · Academic &amp; Research Inquiries</span>
+        </div>
+        <h2 class="footer-heading reveal-up" style="--delay: 0.06s;">
+          Available for research collaborations,<br />
+          faculty opportunities, and guest lectures.
+        </h2>
+        <div class="footer-cta-row reveal-up" style="--delay: 0.12s;">
+          <a href="mailto:deepikapahuja.0911@gmail.com" class="btn-pill btn-pill-light">
+            <span class="btn-slide-wrap">
+              <span class="btn-slide-text">Start a Conversation</span>
+              <span class="btn-slide-text btn-slide-clone" aria-hidden="true">Start a Conversation</span>
+            </span>
+            <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+
+          <button id="copy-email-btn" type="button" class="footer-copy-btn">
+            <span id="copy-email-text">deepikapahuja.0911@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
+
+          <a href="tel:+918851190819" class="footer-copy-btn">+91-8851190819</a>
+        </div>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-bottom">
+        <div class="footer-identity">
+          <span class="footer-wordmark">Dr. Deepika Pahuja</span>
+          <span class="footer-sub">Assistant Professor · Department of Computer Science &amp; Technology, Manav Rachna University</span>
+        </div>
+
+        <nav class="footer-links" aria-label="External academic links">
+          <a href="mailto:deepikapahuja.0911@gmail.com" class="footer-link">Email</a>
+          <a href="https://www.linkedin.com/in/dr-deepika-pahuja-3a03135b/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+          <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="footer-link">Google Scholar</a>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 Dr. Deepika Pahuja</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLAT EDITORIAL BRIEF / OVERVIEW MODAL
+       No backdrop-blur, no drop glow — crisp solid surface & 1px border
+  ========================================================== -->
+  <div id="brief-modal" class="editorial-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-scrim" id="modal-scrim"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span id="modal-eyebrow" class="modal-eyebrow">Research Brief</span>
+        <button id="modal-close" class="modal-close-btn" type="button" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="6" y1="18" x2="18" y2="6"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-divider"></div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-meta" class="modal-meta"></p>
+      <p id="modal-body" class="modal-body"></p>
+      <div id="modal-highlights" class="modal-highlights"></div>
+      <div class="modal-footer">
+        <a id="modal-primary-link" href="mailto:deepikapahuja.0911@gmail.com" class="btn-pill btn-pill-dark">
+          <span id="modal-primary-label">Request Full Manuscript</span>
+        </a>
+        <button id="modal-close-secondary" type="button" class="editorial-text-link">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
