@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Minimalist editorial architectural plate depicting a Bloch sphere and hybrid quantum circuit geometry">
+  <!-- Flat warm linen paper background -->
+  <rect width="900" height="1200" fill="#EAE4DB" />
+  <!-- Inner cotton monograph sheet -->
+  <rect x="64" y="64" width="772" height="1072" fill="#FAF9F7" stroke="#C9B59C" stroke-width="1.5" />
+
+  <!-- Subtle architectural registration grid -->
+  <line x1="64" y1="158" x2="836" y2="158" stroke="#E5E0D8" stroke-width="1.2" />
+  <line x1="64" y1="956" x2="836" y2="956" stroke="#E5E0D8" stroke-width="1.2" />
+  <line x1="450" y1="158" x2="450" y2="956" stroke="#E5E0D8" stroke-width="1.2" stroke-dasharray="4 6" />
+
+  <!-- Plate header typography -->
+  <text x="108" y="122" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="2.8" fill="#5A5348">FIG. 03 — BLOCH SPHERE GEOMETRY</text>
+  <text x="792" y="122" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="2" fill="#B45743">HYBRID QML</text>
+
+  <!-- Soft solid sage-linen disc behind sphere (zero gradient!) -->
+  <circle cx="450" cy="540" r="244" fill="#F2EFEA" />
+
+  <!-- Outer meridian ring -->
+  <circle cx="450" cy="540" r="244" fill="none" stroke="#060403" stroke-width="2" />
+
+  <!-- Secondary architectural construction rings -->
+  <circle cx="450" cy="540" r="276" fill="none" stroke="#C9B59C" stroke-width="1" stroke-dasharray="3 7" />
+
+  <!-- Latitude ellipses -->
+  <ellipse cx="450" cy="540" rx="244" ry="76" fill="none" stroke="#060403" stroke-width="1.5" />
+  <ellipse cx="450" cy="436" rx="221" ry="52" fill="none" stroke="#C9B59C" stroke-width="1.2" />
+  <ellipse cx="450" cy="644" rx="221" ry="52" fill="none" stroke="#C9B59C" stroke-width="1.2" />
+
+  <!-- Longitude rotated ellipse -->
+  <ellipse cx="450" cy="540" rx="108" ry="244" fill="none" stroke="#B2B2A1" stroke-width="1.4" />
+
+  <!-- Primary axes -->
+  <line x1="450" y1="238" x2="450" y2="842" stroke="#060403" stroke-width="1.5" />
+  <line x1="166" y1="540" x2="734" y2="540" stroke="#060403" stroke-width="1.2" stroke-dasharray="6 5" />
+  <line x1="292" y1="620" x2="608" y2="460" stroke="#5A5348" stroke-width="1.2" stroke-dasharray="5 5" />
+
+  <!-- Axis tick marks -->
+  <line x1="440" y1="296" x2="460" y2="296" stroke="#060403" stroke-width="2" />
+  <line x1="440" y1="784" x2="460" y2="784" stroke="#060403" stroke-width="2" />
+
+  <!-- State vector |ψ⟩ projected cleanly -->
+  <line x1="450" y1="540" x2="582" y2="394" stroke="#B45743" stroke-width="3" />
+  <line x1="582" y1="394" x2="582" y2="579" stroke="#B45743" stroke-width="1.3" stroke-dasharray="4 5" />
+  <line x1="450" y1="540" x2="582" y2="579" stroke="#B45743" stroke-width="1.3" stroke-dasharray="4 5" />
+
+  <!-- Angle arc θ -->
+  <path d="M 450 456 A 84 84 0 0 1 507 478" fill="none" stroke="#B45743" stroke-width="1.5" />
+  <text x="488" y="452" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#B45743">θ</text>
+  <text x="518" y="576" font-family="Georgia, serif" font-style="italic" font-size="20" fill="#5A5348">φ</text>
+
+  <!-- Flat matte spheres / nodes -->
+  <circle cx="450" cy="540" r="6" fill="#060403" />
+  <circle cx="582" cy="394" r="14" fill="#B45743" />
+  <circle cx="582" cy="394" r="24" fill="none" stroke="#B45743" stroke-width="1.2" />
+  <circle cx="582" cy="579" r="5" fill="#B45743" />
+  <circle cx="338" cy="644" r="9" fill="#060403" />
+  <circle cx="338" cy="644" r="17" fill="none" stroke="#C9B59C" stroke-width="1.2" />
+
+  <!-- Basis state labels -->
+  <text x="450" y="218" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.5" fill="#060403">|0⟩</text>
+  <text x="450" y="876" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.5" fill="#060403">|1⟩</text>
+  <text x="752" y="546" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#5A5348">|+⟩</text>
+  <text x="148" y="546" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#5A5348">|-⟩</text>
+  <text x="614" y="388" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#B45743">|ψ⟩</text>
+
+  <!-- Corner registration hairlines -->
+  <path d="M 108 196 L 108 178 L 126 178" fill="none" stroke="#C9B59C" stroke-width="1.3" />
+  <path d="M 792 196 L 792 178 L 774 178" fill="none" stroke="#C9B59C" stroke-width="1.3" />
+  <path d="M 108 918 L 108 936 L 126 936" fill="none" stroke="#C9B59C" stroke-width="1.3" />
+  <path d="M 792 918 L 792 936 L 774 936" fill="none" stroke="#C9B59C" stroke-width="1.3" />
+
+  <!-- Minimalist hybrid variational circuit strip at bottom -->
+  <g transform="translate(108, 1004)">
+    <text x="0" y="-12" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#5A5348">VARIATIONAL ANSATZ · U(θ)</text>
+    <!-- Two qubit wires -->
+    <line x1="0" y1="22" x2="684" y2="22" stroke="#060403" stroke-width="1.5" />
+    <line x1="0" y1="68" x2="684" y2="68" stroke="#060403" stroke-width="1.5" />
+
+    <!-- Encoding gates -->
+    <rect x="76" y="4" width="60" height="36" rx="4" fill="#F2EFEA" stroke="#060403" stroke-width="1.4" />
+    <text x="106" y="27" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#060403">Ry</text>
+
+    <rect x="76" y="50" width="60" height="36" rx="4" fill="#F2EFEA" stroke="#060403" stroke-width="1.4" />
+    <text x="106" y="73" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#060403">Ry</text>
+
+    <!-- Entanglement CNOT -->
+    <line x1="234" y1="22" x2="234" y2="80" stroke="#B45743" stroke-width="1.8" />
+    <circle cx="234" cy="22" r="6" fill="#B45743" />
+    <circle cx="234" cy="68" r="12" fill="#FAF9F7" stroke="#B45743" stroke-width="1.8" />
+    <line x1="222" y1="68" x2="246" y2="68" stroke="#B45743" stroke-width="1.8" />
+
+    <!-- Trainable rotation block -->
+    <rect x="330" y="4" width="76" height="36" rx="4" fill="#060403" />
+    <text x="368" y="27" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#FAF9F7">Rz(θ₁)</text>
+
+    <rect x="330" y="50" width="76" height="36" rx="4" fill="#060403" />
+    <text x="368" y="73" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#FAF9F7">Rx(θ₂)</text>
+
+    <!-- Entanglement CNOT 2 -->
+    <line x1="504" y1="10" x2="504" y2="68" stroke="#B45743" stroke-width="1.8" />
+    <circle cx="504" cy="68" r="6" fill="#B45743" />
+    <circle cx="504" cy="22" r="12" fill="#FAF9F7" stroke="#B45743" stroke-width="1.8" />
+    <line x1="492" y1="22" x2="516" y2="22" stroke="#B45743" stroke-width="1.8" />
+
+    <!-- Measurement box -->
+    <rect x="602" y="4" width="52" height="36" rx="4" fill="#FAF9F7" stroke="#C9B59C" stroke-width="1.4" />
+    <path d="M 615 30 A 13 13 0 0 1 641 30" fill="none" stroke="#060403" stroke-width="1.4" />
+    <line x1="628" y1="30" x2="636" y2="14" stroke="#B45743" stroke-width="1.5" />
+
+    <rect x="602" y="50" width="52" height="36" rx="4" fill="#FAF9F7" stroke="#C9B59C" stroke-width="1.4" />
+    <path d="M 615 76 A 13 13 0 0 1 641 76" fill="none" stroke="#060403" stroke-width="1.4" />
+    <line x1="628" y1="76" x2="636" y2="60" stroke="#B45743" stroke-width="1.5" />
+  </g>
+</svg>
